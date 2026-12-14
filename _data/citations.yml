@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-11-30'
+  last_updated: '2026-12-14'
 papers:
   gY7dBboAAAAJ:9yKSN-GCB0IC:
     citations: 5
     title: Experimental Analysis of the Relevance of Features and Effects on Gender Classification Models for Social Media Author Profiling.
     year: '2021'
   gY7dBboAAAAJ:Se3iqnhoufwC:
-    citations: 1
+    citations: 2
     title: 'Beyond the explicit: A bilingual dataset for dehumanization detection in social media'
     year: '2026'
   gY7dBboAAAAJ:Tyk-4Ss8FVUC:
@@ -18,11 +18,11 @@ papers:
     title: "Uncovering hidden temporal and semantic dataset\u2019s bias in hate speech: A Study of MetaHate's Diachronic and Lexical Variability"
     year: '2026'
   gY7dBboAAAAJ:UebtZRa9Y70C:
-    citations: 10
+    citations: 11
     title: Can llms evaluate what they cannot annotate? revisiting llm reliability in hate speech detection
     year: '2026'
   gY7dBboAAAAJ:W7OEmFMy1HYC:
-    citations: 5
+    citations: 6
     title: A systematic review of automated hyperpartisan news detection
     year: '2025'
   gY7dBboAAAAJ:WF5omc3nYNoC:
@@ -30,7 +30,7 @@ papers:
     title: 'WATCHED: A Web AI Agent Tool for Combating Hate speech by Expanding Data'
     year: '2025'
   gY7dBboAAAAJ:Y0pCki6q_DkC:
-    citations: 27
+    citations: 28
     title: Towards efficient and explainable hate speech detection via model distillation
     year: '2025'
   gY7dBboAAAAJ:_kc_bZDykSQC:
@@ -50,7 +50,7 @@ papers:
     title: 'Partisanlens: A multilingual dataset of hyperpartisan and conspiratorial immigration narratives in european media'
     year: '2026'
   gY7dBboAAAAJ:qjMakFHDy7sC:
-    citations: 61
+    citations: 62
     title: 'MetaHate: A Dataset for Unifying Efforts on Hate Speech Detection'
     year: '2024'
   gY7dBboAAAAJ:qxL8FJ1GzNcC:
